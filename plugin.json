@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "postory",
+  "version": "1.0.0",
+  "description": "Create posts, images and short videos, then schedule and publish them to your social channels from Hermes Agent, through Postory's hosted MCP server.",
+  "author": {
+    "name": "Postory",
+    "url": "https://postory.io"
+  },
+  "homepage": "https://postory.io/features/mcp",
+  "repository": "https://github.com/postory-io/postory-hermes-plugin",
+  "license": "MIT",
+  "keywords": ["social media", "scheduler", "x", "linkedin", "instagram", "threads", "tiktok", "mcp"]
+}
